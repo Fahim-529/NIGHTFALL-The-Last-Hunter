@@ -59,3 +59,35 @@ The core mathematical utilities and keyboard/mouse input systems are implemented
 **Current Status:**
 
 The audio and sound systems are implemented to support the game's atmosphere and gameplay interactions.
+
+### Week 4 – Particle Effects and Interactive Environment
+
+**Files Added:**
+- `src/particles.js`
+- `src/environment.js`
+
+**Work Completed:**
+
+**Particle Effects System (`particles.js`)**
+
+1. Implemented a particle management system for visual effects.
+2. Added blood particles, muzzle flashes, and shotgun pellet trails.
+3. Implemented explosion effects, impact sparks, and wood splinters.
+4. Added floating jungle leaves and drifting fog for environmental atmosphere.
+5. Implemented particle movement, lifetime management, and fading effects.
+6. Added ground decals and combat effect rendering.
+
+**Interactive Environment System (`environment.js`)**
+
+1. Implemented the interactive jungle environment manager.
+2. Added randomly generated explosive barrels.
+3. Implemented barrel explosions with damage, knockback, and visual effects.
+4. Added fallen logs with collision detection.
+5. Implemented breakable logs that can be destroyed by Brute zombies.
+6. Added animated fireflies to create atmospheric environmental effects.
+7. Implemented environmental obstacle rendering and collision management.
+
+**Current Status:**
+The particle effects and interactive environment systems are implemented. These systems add visual realism, environmental interactions, and atmospheric details to the survival horror game.
+
+
